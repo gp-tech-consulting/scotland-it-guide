@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gp-tech-consulting.github.io/scotland-it-guide/sitemap.xml
